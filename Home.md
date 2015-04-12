@@ -1,1 +1,3 @@
-Welcome to the pad-left wiki!
+This pad-left is wrong. pad('abc', 10, '~'); //=> '~~~~~~~~~~abc'
+
+This should be //=> '~~~~~~~abc'
