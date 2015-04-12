@@ -1,6 +1,9 @@
 This pad-left is wrong.
+
 pad('abc', 10, '~');
+
 //=> '~~~~~~~~~~abc'
 
 This should be
+
 //=> '~~~~~~~abc'
