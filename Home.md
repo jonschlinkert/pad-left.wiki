@@ -1,5 +1,9 @@
 This pad-left is wrong. 
 
-pad('abc', 10, '~'); //=> '~~~~~~~~~~abc'
+pad('abc', 10, '~'); //=> 
 
-This should be //=> '~~~~~~~abc'
+'~~~~~~~~~~abc'
+
+This should be //=> 
+
+'~~~~~~~abc'  (Total 10 characters)
